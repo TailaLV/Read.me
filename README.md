@@ -5,8 +5,8 @@ Aqui você encontrará meus principais projetos, estudos e experimentos, minhas 
 
 Estácio de Sá
 
-Em andamento — 7º semestre
-
+Concluído — 2023 a 2026
+ 
 Curso superior bacharel em Ciência da Computação, com foco em segurança da informação, bancos de dados SQL e desenvolvimento, integração e consumo de APIs, programação orientada a objetos, boas práticas de organização de código e testes. A formação inclui o desenvolvimento de projetos acadêmicos.
 
 IFPB
