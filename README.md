@@ -23,13 +23,6 @@ Curso técnico integrado ao ensino médio em Informática, responsável pelo meu
     
 <p align="center">
     <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,py,php,mysql" />
+    <img src="https://skillicons.dev/icons?i=git,github,html,css,js,py,php,mysql" />
   </a>
 </p> 
-
-<div align="center">
-
-<img height=180cm src="https://github-readme-stats.vercel.app/api?username=TailaLV&hide=stars,prs,icons=true&theme=dracula">
-<img height=180cm src="https://github-readme-stats.vercel.app/api/top-langs/?username=TailaLV&theme=dracula">
-
-</div>
